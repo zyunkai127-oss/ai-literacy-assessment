@@ -117,3 +117,7 @@ Compare human–human and model–human agreement by task and dimension. Report 
 ## Earlier activity
 
 The repository still contains the earlier one-paragraph briefing activity: `src/app/s/`, `src/app/api/sessions/`, the teacher dashboard at `/ops`, `src/lib/scoring.ts`, `collaboration.ts`, `model-assessment.ts` and `data/scenario.json`. The landing page no longer links to it. Documents `docs/01`–`05` describe that activity. [`docs/06_unified_assessment_model.md`](docs/06_unified_assessment_model.md) is a draft for a future model and is not yet implemented.
+
+## Team
+
+**Nottingbridge** (Cambridge EduX 2026): Junhong Lai, Yunkai Zhou, Lingke Huang, Yan Zhang and Yueling Hong.
